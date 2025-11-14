@@ -1,0 +1,14 @@
+{
+    "transacoes": [
+        {
+            "tipo": "entrada",
+            "valor": 23.0,
+            "categoria": "test"
+        },
+        {
+            "tipo": "saida",
+            "valor": 23.0,
+            "categoria": "test"
+        }
+    ]
+}

@@ -6,18 +6,26 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "db:init": "node scripts/init-db.js"
   },
   "dependencies": {
-    "next": "16.0.3",
-    "react": "19.2.0",
-    "react-dom": "19.2.0"
+    "@tanstack/react-query": "^5.90.8",
+    "bcryptjs": "^2.4.3",
+    "bootstrap": "^5.3.3",
+    "date-fns": "^4.1.0",
+    "lucide-react": "^0.553.0",
+    "next": "^14.2.33",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "babel-plugin-react-compiler": "1.0.0",
-    "eslint": "^9",
-    "eslint-config-next": "16.0.3",
-    "tailwindcss": "^4"
+    "@tailwindcss/postcss": "^4.0.0-alpha.13",
+    "babel-plugin-react-compiler": "^0.0.0-experimental-c23de8f-20240529",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "14.2.3",
+    "tailwindcss": "^4.0.0-alpha.13"
   }
 }

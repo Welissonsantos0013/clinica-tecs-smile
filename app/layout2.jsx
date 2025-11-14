@@ -1,0 +1,37 @@
+// Nome do arquivo: app/layout.jsx
+import React from "react";
+import Script from "next/script";
+// Importe aqui seus CSS globais, se tiver
+// import './globals.css';
+
+export const metadata = {
+  title: "Tec Smile",
+  description: "Seu Sorriso, Nossa Paixão.",
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="pt-br">
+      <head>
+        {/* Carrega o CSS do Bootstrap globalmente */}
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+          crossOrigin="anonymous"
+        />
+
+        <link href="/css/carousel.css" />
+      </head>
+      <body>
+        {children}
+
+        <Script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+          crossOrigin="anonymous"
+        />
+      </body>
+    </html>
+  );
+}
